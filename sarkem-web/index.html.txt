@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarkem Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Sarkem Web 🚀</h1>
+        <p>Website ini dibuat oleh Mang El, full power dari kampung untuk dunia!</p>
+    </header>
+
+    <main>
+        <button id="klikSaya">Klik Aku</button>
+        <p id="pesan"></p>
+    </main>
+
+    <footer>
+        <p>© 2025 Sarkem Web - Dibuat dengan ❤️ dan kopi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

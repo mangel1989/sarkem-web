@@ -1,0 +1,3 @@
+document.getElementById("klikSaya").addEventListener("click", function() {
+    document.getElementById("pesan").textContent = "Mantap! Tombolnya sudah diklik 🚀";
+});
